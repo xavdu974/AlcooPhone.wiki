@@ -11,6 +11,10 @@ PEREIRA Clemence : développeuse
 MIREUX Mélanie : développeuse, graphiste
 
 ## Besoin
+Il est difficile d'estimer son taux d'alcoolémie rapidement et simplement.
+Le téléphone étant toujours à porter de main il nous a semblé nécessaire de développer une application mobile pour faire le calcul de son taux d'alcoolémie.
+Des applications existantes sur ce type de projet, manque d'ergonomie et de simplicité.
+
 
 
 ## Objectifs
