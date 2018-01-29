@@ -3,11 +3,14 @@
 
 ## Contexte
 
-
 ## Les acteurs
 
 ## Besoin
 
 ## Objectifs
 
-## Pourquoi Ionic ?
+## Spécifications techniques
+
+## Livrable
+
+## Planification
