@@ -47,7 +47,8 @@ Lien du prototype en ligne : https://marvelapp.com/7ea8g5e/screen/37503317
 
 ## Spécifications techniques
 
-Nous avons décidé de 
+Nous avons choisi d'utiliser le framework Ionic pour développer notre application AlcoolPhone.
+Ionic est multiplateforme, ce qui nous permet d'avoir notre application sur Android et iOS.
 
 Avantages d'une application hybride 👍 :
 - cela coute peu cher car il faut développer une application pour tout les OS au lieu d'en faire une application native pour chaque.
