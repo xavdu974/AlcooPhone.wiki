@@ -15,7 +15,11 @@ MIREUX Mélanie : développeuse, graphiste
 
 ## Objectifs
 
+## Scénarios
+
 ## Spécifications techniques
+
+## Maquettes
 
 ## Livrable
 
