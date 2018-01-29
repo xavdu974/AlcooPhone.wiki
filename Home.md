@@ -27,12 +27,16 @@ Clémence prévoit de passer une soirée mouvementée au pub Morrison sur Cannes
 Avant de partir au Morisson elle ouvre l'application et indique les boissons qu'elle aimerait consommer pour pouvoir anticiper sa consommation d'alcool.
 
 ## Tâches utilisateurs IHM
-A partir des scénarios nous avons isoler les tâches suivantes :
+A partir des scénarios nous avons isolé les tâches suivantes :
 * Aller sur l'application AlcooPhone
 * Commencer le test
 - renseigner son sexe, son âge et son poids
 - ajouter les consommations 
-- renseigner 
+- renseigner l'horaire de la dernière consommation
+* Affichage du résultat
+- visualiser son taux d'alcoolémie
+- visualiser son état de conduite
+
 
 ## Maquettes
 Prototype des écrans de l'application pour permettre de visualiser la navigation au sein de l'application par l'outil MarvelApp.
