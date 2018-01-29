@@ -14,10 +14,11 @@ MIREUX Mélanie : développeuse, graphiste
 Il est difficile d'estimer son taux d'alcoolémie rapidement et simplement.
 Le téléphone étant toujours à porter de main il nous a semblé nécessaire de développer une application mobile pour faire le calcul de son taux d'alcoolémie.
 Des applications existantes sur ce type de projet, manque d'ergonomie et de simplicité.
-
-
+La cible visée sont les personnes ayant un véhicule et consommant de l'alcool.
 
 ## Objectifs
+L'application permet de réduire le nombre d'accident sur la route dû à la négligence et la l'ignorance des conducteurs consommant de l'alcool.
+Permet aux conducteurs de repartir en toute sécurité.
 
 ## Scénarios
 Pour le nouvel ans, Mélanie organise une soirée arrosée. Kim participant de cette soirée a bu une coupe de champagne et un verre de cidre. Il voudrait savoir s'il peut reprendre la route après avoir dansé pendant 2 heures aux doux son de Beyoncé. Avant de reprendre la route il ouvre l'application AlcooPhone sur son téléphone pour savoir son taux d'alcoolémie et si il peut reprendre le volant.
