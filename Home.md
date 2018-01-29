@@ -31,9 +31,8 @@ Avantages d'une application hybride 👍 :
 - touche un panel large
 
 Inconvénients d'une application hybride 👎 : 
-
-
-
+- moins performant
+- ne respecte pas les guidelines des OS, material design...
 
 ## Maquettes
 
