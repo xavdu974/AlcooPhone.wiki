@@ -68,7 +68,11 @@ Différentes étapes de livraison sont réalisées au cours du développement de
 - 5 mars : livraison de l'application et présentation du concept.
 
 ## Planification
-Nous avons réalisé en amont un diagramme de Gantt afin de visualiser et d'estimer le temps des diverses tâches consacrées au projet.
-[[https://drive.google.com/open?id=193mtCC25af3HV8v9excCA1GkfowQnwUE]]
+Nous avons réalisé en amont un diagramme de Gantt afin de visualiser et d'estimer le temps des diverses tâches consacrées au projet : 
+
+https://drive.google.com/open?id=1lqM6_q6H6I2jCa1neh4UsGyd1HHHHGAo
+
 Nous avons réalisé un trello afin de pouvoir visualiser les différentes tâches destinées à chacun.
+
+https://drive.google.com/open?id=193mtCC25af3HV8v9excCA1GkfowQnwUE
 
