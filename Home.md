@@ -57,5 +57,9 @@ Inconvénients d'une application hybride 👎 :
 
 ## Livrable
 
+Différentes étapes de livraison sont réalisées au cours du développement de l'application :
+- 5 février : livraison du cahier des charges
+- 5 mars : livraison de l'application et présentation du concept.
+
 ## Planification
 Nous avons réalisé en amont un diagramme de Gantt afin de visualiser et d'estimer le temps des diverses tâches consacrées au projet.
