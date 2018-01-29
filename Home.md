@@ -21,7 +21,18 @@ Pour le nouvel ans, Mélanie organise une soirée arrosée. Kim participant de c
 Clémence prévoit de passer une soirée mouvementée au pub Morrison sur Cannes mais souhaite savoir combien de verres elle pourra consommer au cours de cette soirée afin de pouvoir raccompagner en Van ses amis alcoolisés, en toute sécurité.
 Avant de partir au Morisson elle ouvre l'application et indique les boissons qu'elle aimerait consommer pour pouvoir anticiper sa consommation d'alcool.
 
+## Taches utilisateurs
+A partir des scénarios nous avons 
+
+## Maquettes
+Prototype des écrans de l'application pour permettre de visualiser la navigation au sein de l'application par l'outil MarvelApp.
+
+Lien du prototype en ligne : https://marvelapp.com/7ea8g5e/screen/37503317
+
 ## Spécifications techniques
+
+Nous avons décidé de 
+
 Avantages d'une application hybride 👍 :
 - cela coute peu cher car il faut développer une application pour tout les OS au lieu d'en faire une application native pour chaque.
 - ca prend peu de temps
@@ -34,12 +45,7 @@ Inconvénients d'une application hybride 👎 :
 - moins performant
 - ne respecte pas les guidelines des OS, material design...
 
-## Maquettes
-Prototype des écrans de l'application pour permettre de visualiser la navigation au sein de l'application par l'outil MarvelApp.
-
-Lien du prototype en ligne : https://marvelapp.com/7ea8g5e/screen/37503317
-
-
 ## Livrable
 
 ## Planification
+Gant
