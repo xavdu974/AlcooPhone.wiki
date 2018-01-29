@@ -35,6 +35,9 @@ Inconvénients d'une application hybride 👎 :
 - ne respecte pas les guidelines des OS, material design...
 
 ## Maquettes
+Prototype des écrans de l'application pour permettre de visualiser la navigation au sein de l'application par l'outil MarvelApp.
+Lien du prototype en ligne : https://marvelapp.com/7ea8g5e/screen/37503317
+
 
 ## Livrable
 
