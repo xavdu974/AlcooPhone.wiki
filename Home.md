@@ -2,7 +2,7 @@
 
 
 ## Contexte
-Dans le cadre du cours de Technologies Mobiles dispensé par la licence professionnelle développement d'applications mobiles, nous avons réalisé une application intitulé "AlcooTest".
+Dans le cadre du cours de Technologies Mobiles dispensé au sein de la licence professionnelle développement d'applications mobiles, nous avons réalisé une application intitulé "AlcooTest".
 
 ## Les acteurs
 PAILLET Xavier : chef de projet, développeur
@@ -46,6 +46,8 @@ Lien du prototype en ligne : https://marvelapp.com/7ea8g5e/screen/37503317
 
 Nous avons choisi d'utiliser le framework Ionic pour développer notre application AlcoolPhone.
 Ionic est multiplateforme, ce qui nous permet d'avoir notre application sur Android et iOS.
+-Langages utilisés : Typescript, HTML5/CSS (css, scss)
+-Frameworks utilisés : Ionic 3, Angular 4, Cordova
 
 Avantages d'une application hybride 👍 :
 - cela coûte peu cher car il faut développer une application pour tout les OS au lieu d'en faire une application native pour chaque.
