@@ -50,4 +50,4 @@ Inconvénients d'une application hybride 👎 :
 ## Livrable
 
 ## Planification
-Gant
+Nous avons réalisé en amont un diagramme de Gantt afin de visualiser et d'estimer le temps des diverses taches consacrées au projet.
