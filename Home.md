@@ -22,6 +22,18 @@ Clémence prévoit de passer une soirée mouvementée au pub Morrison sur Cannes
 Avant de partir au Morisson elle ouvre l'application et indique les boissons qu'elle aimerait consommer pour pouvoir anticiper sa consommation d'alcool.
 
 ## Spécifications techniques
+Avantages d'une application hybride 👍 :
+- cela coute peu cher car il faut développer une application pour tout les OS au lieu d'en faire une application native pour chaque.
+- ca prend peu de temps
+- on peut télécharger l'application sur tout les stores
+- langage commun
+- on peut l'utiliser sur le web et les applications
+- touche un panel large
+
+Inconvénients d'une application hybride 👎 : 
+
+
+
 
 ## Maquettes
 
