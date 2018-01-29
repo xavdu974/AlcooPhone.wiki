@@ -69,5 +69,6 @@ Différentes étapes de livraison sont réalisées au cours du développement de
 
 ## Planification
 Nous avons réalisé en amont un diagramme de Gantt afin de visualiser et d'estimer le temps des diverses tâches consacrées au projet.
+[[https://drive.google.com/open?id=193mtCC25af3HV8v9excCA1GkfowQnwUE]]
 Nous avons réalisé un trello afin de pouvoir visualiser les différentes tâches destinées à chacun.
 
